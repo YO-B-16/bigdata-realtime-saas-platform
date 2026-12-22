@@ -1,0 +1,180 @@
+name: ecosysteme-big-data
+
+# Plateforme Big Data multi-tenant :
+#   producer.py -> Kafka (topic orders, 3 partitions) -> Spark Structured Streaming
+#   -> MinIO (lake: bronze / silver / gold) -> restitution / analytique
+#
+# Ports exposés sur l'hôte :
+#   Kafka (externe)      : localhost:19092
+#   Spark Master UI      : localhost:8081   (RPC : 7077)
+#   Spark Worker 1 UI    : localhost:8082
+#   Spark Worker 2 UI    : localhost:8083
+#   MinIO S3 API         : localhost:9000
+#   MinIO Console        : localhost:9001
+#   JupyterLab           : localhost:8888   (token: bigdata)
+
+x-spark-common: &spark-common
+  image: lakehouse/spark:3.5.3
+  build:
+    context: ./docker/spark
+  environment:
+    SPARK_NO_DAEMONIZE: "true"
+    PYSPARK_PYTHON: /opt/conda/bin/python
+    PYSPARK_DRIVER_PYTHON: /opt/conda/bin/python
+    PYSPARK_SUBMIT_ARGS: ""
+    SPARK_WORKER_DIR: /home/jovyan/spark-worker
+    SPARK_LOCAL_DIRS: /home/jovyan/spark-local
+  volumes:
+    - .:/home/jovyan/work
+  healthcheck:
+    disable: true
+
+services:
+  kafka:
+    image: apache/kafka:3.8.0
+    container_name: ebd-kafka
+    hostname: kafka
+    ports:
+      - "19092:19092"
+    environment:
+      CLUSTER_ID: "MkU3OEVBNTcwNTJENDM2Qk"
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093,EXTERNAL://:19092
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092,EXTERNAL://localhost:19092
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT,EXTERNAL:PLAINTEXT
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+      KAFKA_GROUP_MIN_SESSION_TIMEOUT_MS: 100
+      KAFKA_NUM_PARTITIONS: 3
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "false"
+      KAFKA_LOG_RETENTION_HOURS: 24
+    volumes:
+      - kafka_data:/var/lib/kafka/data
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/kafka/bin/kafka-broker-api-versions.sh --bootstrap-server localhost:9092 >/dev/null 2>&1"]
+      interval: 10s
+      timeout: 10s
+      retries: 12
+
+  spark-master:
+    <<: *spark-common
+    container_name: ebd-spark-master
+    hostname: spark-master
+    command:
+      - /usr/local/spark/bin/spark-class
+      - org.apache.spark.deploy.master.Master
+      - --host
+      - spark-master
+      - --port
+      - "7077"
+      - --webui-port
+      - "8080"
+    ports:
+      - "7077:7077"
+      - "8081:8080"
+
+  spark-worker-1:
+    <<: *spark-common
+    container_name: ebd-spark-worker-1
+    hostname: spark-worker-1
+    depends_on:
+      - spark-master
+    command:
+      - /usr/local/spark/bin/spark-class
+      - org.apache.spark.deploy.worker.Worker
+      - spark://spark-master:7077
+      - --webui-port
+      - "8081"
+      - --cores
+      - "2"
+      - --memory
+      - "1536m"
+    ports:
+      - "8082:8081"
+
+  spark-worker-2:
+    <<: *spark-common
+    container_name: ebd-spark-worker-2
+    hostname: spark-worker-2
+    depends_on:
+      - spark-master
+    command:
+      - /usr/local/spark/bin/spark-class
+      - org.apache.spark.deploy.worker.Worker
+      - spark://spark-master:7077
+      - --webui-port
+      - "8082"
+      - --cores
+      - "2"
+      - --memory
+      - "1536m"
+    ports:
+      - "8083:8082"
+
+  minio:
+    image: bitnamilegacy/minio:latest
+    container_name: ebd-minio
+    hostname: minio
+    user: "root"
+    command:
+      - server
+      - /data/minio
+      - --address
+      - ":9000"
+      - --console-address
+      - ":9001"
+    environment:
+      MINIO_ROOT_USER: minioadmin
+      MINIO_ROOT_PASSWORD: minioadmin
+      MINIO_BROWSER: "on"
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    volumes:
+      - minio_data:/data
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:9000/minio/health/live"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+
+  jupyter:
+    <<: *spark-common
+    container_name: ebd-jupyter
+    hostname: jupyter
+    depends_on:
+      - spark-master
+      - kafka
+      - minio
+    environment:
+      SPARK_NO_DAEMONIZE: "true"
+      PYSPARK_PYTHON: /opt/conda/bin/python
+      PYSPARK_DRIVER_PYTHON: /opt/conda/bin/python
+      PYSPARK_SUBMIT_ARGS: "--driver-memory 2g --conf spark.driver.maxResultSize=1g pyspark-shell"
+      SPARK_WORKER_DIR: /home/jovyan/spark-worker
+      SPARK_LOCAL_DIRS: /home/jovyan/spark-local
+      SPARK_MASTER: spark://spark-master:7077
+      SPARK_DRIVER_HOST: jupyter
+      MINIO_ENDPOINT: http://minio:9000
+      MINIO_ACCESS_KEY: minioadmin
+      MINIO_SECRET_KEY: minioadmin
+      MINIO_BUCKET: lake
+      KAFKA_BOOTSTRAP: kafka:9092
+      JUPYTER_TOKEN: bigdata
+      JUPYTER_ENABLE_LAB: "yes"
+    ports:
+      - "8888:8888"
+      - "4040:4040"
+    volumes:
+      - .:/home/jovyan/work
+    working_dir: /home/jovyan/work
+
+volumes:
+  kafka_data:
+  minio_data:

@@ -1,0 +1,200 @@
+{"restaurant_id": "R-001", "name": "Trattoria Majorelle 001", "city": "Tanger", "category": "pizza", "latitude": 35.718683, "longitude": -5.891674}
+{"restaurant_id": "R-002", "name": "Snack Medina 002", "city": "Casablanca", "category": "tacos", "latitude": 33.498185, "longitude": -7.654809}
+{"restaurant_id": "R-003", "name": "Trattoria Zitoun 003", "city": "Casablanca", "category": "pizza", "latitude": 33.607663, "longitude": -7.557588}
+{"restaurant_id": "R-004", "name": "Cafe Majorelle 004", "city": "Rabat", "category": "patisserie", "latitude": 34.070409, "longitude": -6.92056}
+{"restaurant_id": "R-005", "name": "Dragon Majorelle 005", "city": "Agadir", "category": "chinois", "latitude": 30.372677, "longitude": -9.524946}
+{"restaurant_id": "R-006", "name": "Tacos & Grill Atlas 006", "city": "Rabat", "category": "tacos", "latitude": 33.998337, "longitude": -6.866567}
+{"restaurant_id": "R-007", "name": "Trattoria Nour 007", "city": "Casablanca", "category": "pizza", "latitude": 33.578896, "longitude": -7.514101}
+{"restaurant_id": "R-008", "name": "Grill Yasmine 008", "city": "Rabat", "category": "burger", "latitude": 34.082572, "longitude": -6.863738}
+{"restaurant_id": "R-009", "name": "Tacos Zitoun 009", "city": "Casablanca", "category": "tacos", "latitude": 33.616791, "longitude": -7.512165}
+{"restaurant_id": "R-010", "name": "Tacos & Grill Majorelle 010", "city": "Agadir", "category": "tacos", "latitude": 30.420346, "longitude": -9.544642}
+{"restaurant_id": "R-011", "name": "Chez Ali Majorelle 011", "city": "Casablanca", "category": "libanais", "latitude": 33.605391, "longitude": -7.560432}
+{"restaurant_id": "R-012", "name": "Sakura Zitoun 012", "city": "Casablanca", "category": "sushi", "latitude": 33.519244, "longitude": -7.609087}
+{"restaurant_id": "R-013", "name": "Tajine Corniche 013", "city": "Oujda", "category": "marocain", "latitude": 34.736256, "longitude": -1.86444}
+{"restaurant_id": "R-014", "name": "Pizza Medina 014", "city": "Casablanca", "category": "pizza", "latitude": 33.535939, "longitude": -7.636043}
+{"restaurant_id": "R-015", "name": "Chez Ali Nour 015", "city": "Oujda", "category": "libanais", "latitude": 34.664701, "longitude": -1.842272}
+{"restaurant_id": "R-016", "name": "Burger Zitoun 016", "city": "Marrakech", "category": "burger", "latitude": 31.668698, "longitude": -7.974864}
+{"restaurant_id": "R-017", "name": "Panda Medina 017", "city": "Fes", "category": "chinois", "latitude": 34.011019, "longitude": -4.920728}
+{"restaurant_id": "R-018", "name": "Patisserie Al Firdaous 018", "city": "Casablanca", "category": "patisserie", "latitude": 33.630876, "longitude": -7.645345}
+{"restaurant_id": "R-019", "name": "Panda Atlas 019", "city": "Casablanca", "category": "chinois", "latitude": 33.554663, "longitude": -7.574458}
+{"restaurant_id": "R-020", "name": "Grill Al Firdaous 020", "city": "Marrakech", "category": "burger", "latitude": 31.658345, "longitude": -8.042772}
+{"restaurant_id": "R-021", "name": "Grill Corniche 021", "city": "Meknes", "category": "burger", "latitude": 33.831348, "longitude": -5.557738}
+{"restaurant_id": "R-022", "name": "Grill Anfa 022", "city": "Marrakech", "category": "burger", "latitude": 31.630729, "longitude": -8.044074}
+{"restaurant_id": "R-023", "name": "Dar Corniche 023", "city": "Tanger", "category": "marocain", "latitude": 35.801502, "longitude": -5.827699}
+{"restaurant_id": "R-024", "name": "Trattoria Corniche 024", "city": "Fes", "category": "pizza", "latitude": 34.031277, "longitude": -5.062401}
+{"restaurant_id": "R-025", "name": "Burger Al Firdaous 025", "city": "Rabat", "category": "burger", "latitude": 33.979439, "longitude": -6.830823}
+{"restaurant_id": "R-026", "name": "Patisserie Salam 026", "city": "Casablanca", "category": "patisserie", "latitude": 33.615634, "longitude": -7.649257}
+{"restaurant_id": "R-027", "name": "Sushi Bar Salam 027", "city": "Marrakech", "category": "sushi", "latitude": 31.689089, "longitude": -7.993398}
+{"restaurant_id": "R-028", "name": "Tajine Majorelle 028", "city": "Casablanca", "category": "marocain", "latitude": 33.556939, "longitude": -7.56233}
+{"restaurant_id": "R-029", "name": "Patisserie Zitoun 029", "city": "Rabat", "category": "patisserie", "latitude": 33.976852, "longitude": -6.867506}
+{"restaurant_id": "R-030", "name": "Tajine Zitoun 030", "city": "Marrakech", "category": "marocain", "latitude": 31.550651, "longitude": -7.947845}
+{"restaurant_id": "R-031", "name": "Tacos Corniche 031", "city": "Casablanca", "category": "tacos", "latitude": 33.504437, "longitude": -7.631719}
+{"restaurant_id": "R-032", "name": "Tajine Anfa 032", "city": "Tanger", "category": "marocain", "latitude": 35.795236, "longitude": -5.772819}
+{"restaurant_id": "R-033", "name": "Riad Medina 033", "city": "Marrakech", "category": "marocain", "latitude": 31.579966, "longitude": -8.045591}
+{"restaurant_id": "R-034", "name": "Dragon Nour 034", "city": "Rabat", "category": "chinois", "latitude": 34.079114, "longitude": -6.912933}
+{"restaurant_id": "R-035", "name": "Tacos Medina 035", "city": "Tanger", "category": "tacos", "latitude": 35.796014, "longitude": -5.785905}
+{"restaurant_id": "R-036", "name": "Dar Salam 036", "city": "Casablanca", "category": "marocain", "latitude": 33.564878, "longitude": -7.602299}
+{"restaurant_id": "R-037", "name": "Dar Nour 037", "city": "Casablanca", "category": "marocain", "latitude": 33.622384, "longitude": -7.532845}
+{"restaurant_id": "R-038", "name": "Pizzeria Zitoun 038", "city": "Casablanca", "category": "pizza", "latitude": 33.51971, "longitude": -7.592097}
+{"restaurant_id": "R-039", "name": "Wok Anfa 039", "city": "Casablanca", "category": "chinois", "latitude": 33.553736, "longitude": -7.512151}
+{"restaurant_id": "R-040", "name": "Douceurs Medina 040", "city": "Casablanca", "category": "patisserie", "latitude": 33.604555, "longitude": -7.552919}
+{"restaurant_id": "R-041", "name": "Patisserie Zitoun 041", "city": "Agadir", "category": "patisserie", "latitude": 30.395273, "longitude": -9.523107}
+{"restaurant_id": "R-042", "name": "Trattoria Corniche 042", "city": "Marrakech", "category": "pizza", "latitude": 31.558646, "longitude": -7.967632}
+{"restaurant_id": "R-043", "name": "Sushi Salam 043", "city": "Marrakech", "category": "sushi", "latitude": 31.562318, "longitude": -8.031368}
+{"restaurant_id": "R-044", "name": "Riad Atlas 044", "city": "Marrakech", "category": "marocain", "latitude": 31.700155, "longitude": -7.969952}
+{"restaurant_id": "R-045", "name": "Trattoria Atlas 045", "city": "Marrakech", "category": "pizza", "latitude": 31.616576, "longitude": -7.967712}
+{"restaurant_id": "R-046", "name": "Burger Corniche 046", "city": "Marrakech", "category": "burger", "latitude": 31.58769, "longitude": -7.997774}
+{"restaurant_id": "R-047", "name": "Burger House Corniche 047", "city": "Tanger", "category": "burger", "latitude": 35.828143, "longitude": -5.764283}
+{"restaurant_id": "R-048", "name": "Tacos Salam 048", "city": "Casablanca", "category": "tacos", "latitude": 33.527205, "longitude": -7.627368}
+{"restaurant_id": "R-049", "name": "Tacos Corniche 049", "city": "Oujda", "category": "tacos", "latitude": 34.646998, "longitude": -1.91849}
+{"restaurant_id": "R-050", "name": "Grill Salam 050", "city": "Marrakech", "category": "burger", "latitude": 31.550752, "longitude": -7.930363}
+{"restaurant_id": "R-051", "name": "Tacos Majorelle 051", "city": "Casablanca", "category": "tacos", "latitude": 33.511569, "longitude": -7.652674}
+{"restaurant_id": "R-052", "name": "Burger House Yasmine 052", "city": "Marrakech", "category": "burger", "latitude": 31.583201, "longitude": -8.006239}
+{"restaurant_id": "R-053", "name": "Grill Nour 053", "city": "Tanger", "category": "burger", "latitude": 35.719679, "longitude": -5.768695}
+{"restaurant_id": "R-054", "name": "Dragon Al Firdaous 054", "city": "Casablanca", "category": "chinois", "latitude": 33.493667, "longitude": -7.546421}
+{"restaurant_id": "R-055", "name": "Burger Nour 055", "city": "Tanger", "category": "burger", "latitude": 35.767769, "longitude": -5.84557}
+{"restaurant_id": "R-056", "name": "Snack Anfa 056", "city": "Casablanca", "category": "tacos", "latitude": 33.580394, "longitude": -7.536265}
+{"restaurant_id": "R-057", "name": "Sushi Bar Anfa 057", "city": "Marrakech", "category": "sushi", "latitude": 31.556193, "longitude": -8.002756}
+{"restaurant_id": "R-058", "name": "Pizza Zitoun 058", "city": "Oujda", "category": "pizza", "latitude": 34.710531, "longitude": -1.881891}
+{"restaurant_id": "R-059", "name": "Panda Anfa 059", "city": "Rabat", "category": "chinois", "latitude": 34.089022, "longitude": -6.883722}
+{"restaurant_id": "R-060", "name": "Sushi Bar Al Firdaous 060", "city": "Casablanca", "category": "sushi", "latitude": 33.521798, "longitude": -7.521882}
+{"restaurant_id": "R-061", "name": "Panda Zitoun 061", "city": "Agadir", "category": "chinois", "latitude": 30.390489, "longitude": -9.55212}
+{"restaurant_id": "R-062", "name": "Pizza Zitoun 062", "city": "Casablanca", "category": "pizza", "latitude": 33.525032, "longitude": -7.522848}
+{"restaurant_id": "R-063", "name": "Dar Al Firdaous 063", "city": "Rabat", "category": "marocain", "latitude": 34.046505, "longitude": -6.857845}
+{"restaurant_id": "R-064", "name": "Tacos & Grill Corniche 064", "city": "Casablanca", "category": "tacos", "latitude": 33.595737, "longitude": -7.605851}
+{"restaurant_id": "R-065", "name": "Chez Ali Atlas 065", "city": "Oujda", "category": "libanais", "latitude": 34.741726, "longitude": -1.946806}
+{"restaurant_id": "R-066", "name": "Burger Atlas 066", "city": "Marrakech", "category": "burger", "latitude": 31.644951, "longitude": -8.00579}
+{"restaurant_id": "R-067", "name": "Panda Salam 067", "city": "Agadir", "category": "chinois", "latitude": 30.366303, "longitude": -9.534179}
+{"restaurant_id": "R-068", "name": "Trattoria Medina 068", "city": "Casablanca", "category": "pizza", "latitude": 33.493371, "longitude": -7.521708}
+{"restaurant_id": "R-069", "name": "Riad Medina 069", "city": "Marrakech", "category": "marocain", "latitude": 31.560696, "longitude": -7.954822}
+{"restaurant_id": "R-070", "name": "Cedre Atlas 070", "city": "Rabat", "category": "libanais", "latitude": 34.056061, "longitude": -6.873548}
+{"restaurant_id": "R-071", "name": "Dragon Medina 071", "city": "Rabat", "category": "chinois", "latitude": 34.052453, "longitude": -6.832894}
+{"restaurant_id": "R-072", "name": "Panda Anfa 072", "city": "Casablanca", "category": "chinois", "latitude": 33.591582, "longitude": -7.621648}
+{"restaurant_id": "R-073", "name": "Pizza Majorelle 073", "city": "Marrakech", "category": "pizza", "latitude": 31.583129, "longitude": -7.935379}
+{"restaurant_id": "R-074", "name": "Beyrouth Nour 074", "city": "Tanger", "category": "libanais", "latitude": 35.750246, "longitude": -5.879808}
+{"restaurant_id": "R-075", "name": "Sakura Atlas 075", "city": "Marrakech", "category": "sushi", "latitude": 31.594906, "longitude": -7.954883}
+{"restaurant_id": "R-076", "name": "Tacos Majorelle 076", "city": "Tanger", "category": "tacos", "latitude": 35.715443, "longitude": -5.882139}
+{"restaurant_id": "R-077", "name": "Riad Yasmine 077", "city": "Casablanca", "category": "marocain", "latitude": 33.629058, "longitude": -7.658147}
+{"restaurant_id": "R-078", "name": "Tajine Medina 078", "city": "Rabat", "category": "marocain", "latitude": 34.02, "longitude": -6.882562}
+{"restaurant_id": "R-079", "name": "Pizzeria Medina 079", "city": "Tanger", "category": "pizza", "latitude": 35.714515, "longitude": -5.785342}
+{"restaurant_id": "R-080", "name": "Patisserie Salam 080", "city": "Tanger", "category": "patisserie", "latitude": 35.719372, "longitude": -5.778266}
+{"restaurant_id": "R-081", "name": "Cafe Salam 081", "city": "Marrakech", "category": "patisserie", "latitude": 31.707563, "longitude": -7.965828}
+{"restaurant_id": "R-082", "name": "Cafe Salam 082", "city": "Oujda", "category": "patisserie", "latitude": 34.669679, "longitude": -1.843503}
+{"restaurant_id": "R-083", "name": "Sakura Nour 083", "city": "Rabat", "category": "sushi", "latitude": 34.012911, "longitude": -6.801316}
+{"restaurant_id": "R-084", "name": "Grill Nour 084", "city": "Agadir", "category": "burger", "latitude": 30.44808, "longitude": -9.634164}
+{"restaurant_id": "R-085", "name": "Burger Majorelle 085", "city": "Casablanca", "category": "burger", "latitude": 33.546836, "longitude": -7.526916}
+{"restaurant_id": "R-086", "name": "Sushi Medina 086", "city": "Casablanca", "category": "sushi", "latitude": 33.604132, "longitude": -7.556773}
+{"restaurant_id": "R-087", "name": "Dragon Salam 087", "city": "Casablanca", "category": "chinois", "latitude": 33.567648, "longitude": -7.659837}
+{"restaurant_id": "R-088", "name": "Panda Al Firdaous 088", "city": "Agadir", "category": "chinois", "latitude": 30.484877, "longitude": -9.555605}
+{"restaurant_id": "R-089", "name": "Pizza Majorelle 089", "city": "Rabat", "category": "pizza", "latitude": 34.061456, "longitude": -6.785048}
+{"restaurant_id": "R-090", "name": "Panda Salam 090", "city": "Oujda", "category": "chinois", "latitude": 34.729379, "longitude": -1.84495}
+{"restaurant_id": "R-091", "name": "Burger House Nour 091", "city": "Marrakech", "category": "burger", "latitude": 31.554144, "longitude": -8.007319}
+{"restaurant_id": "R-092", "name": "Panda Anfa 092", "city": "Tanger", "category": "chinois", "latitude": 35.813981, "longitude": -5.766873}
+{"restaurant_id": "R-093", "name": "Pizza Yasmine 093", "city": "Oujda", "category": "pizza", "latitude": 34.691703, "longitude": -1.984264}
+{"restaurant_id": "R-094", "name": "Sushi Bar Anfa 094", "city": "Tanger", "category": "sushi", "latitude": 35.687546, "longitude": -5.853343}
+{"restaurant_id": "R-095", "name": "Beyrouth Medina 095", "city": "Casablanca", "category": "libanais", "latitude": 33.537621, "longitude": -7.517607}
+{"restaurant_id": "R-096", "name": "Tacos & Grill Al Firdaous 096", "city": "Rabat", "category": "tacos", "latitude": 34.060744, "longitude": -6.913266}
+{"restaurant_id": "R-097", "name": "Tajine Atlas 097", "city": "Oujda", "category": "marocain", "latitude": 34.726397, "longitude": -1.884319}
+{"restaurant_id": "R-098", "name": "Dar Al Firdaous 098", "city": "Fes", "category": "marocain", "latitude": 34.052514, "longitude": -5.042133}
+{"restaurant_id": "R-099", "name": "Snack Zitoun 099", "city": "Marrakech", "category": "tacos", "latitude": 31.623905, "longitude": -8.020101}
+{"restaurant_id": "R-100", "name": "Tacos Majorelle 100", "city": "Rabat", "category": "tacos", "latitude": 33.958196, "longitude": -6.917491}
+{"restaurant_id": "R-101", "name": "Dragon Zitoun 101", "city": "Rabat", "category": "chinois", "latitude": 33.953059, "longitude": -6.811102}
+{"restaurant_id": "R-102", "name": "Snack Majorelle 102", "city": "Tanger", "category": "tacos", "latitude": 35.815547, "longitude": -5.817934}
+{"restaurant_id": "R-103", "name": "Pizza Salam 103", "city": "Casablanca", "category": "pizza", "latitude": 33.56164, "longitude": -7.610509}
+{"restaurant_id": "R-104", "name": "Chez Ali Medina 104", "city": "Marrakech", "category": "libanais", "latitude": 31.681073, "longitude": -8.044214}
+{"restaurant_id": "R-105", "name": "Cafe Anfa 105", "city": "Oujda", "category": "patisserie", "latitude": 34.671078, "longitude": -1.871193}
+{"restaurant_id": "R-106", "name": "Grill Salam 106", "city": "Oujda", "category": "burger", "latitude": 34.725343, "longitude": -1.91422}
+{"restaurant_id": "R-107", "name": "Burger House Zitoun 107", "city": "Agadir", "category": "burger", "latitude": 30.480717, "longitude": -9.664234}
+{"restaurant_id": "R-108", "name": "Riad Yasmine 108", "city": "Meknes", "category": "marocain", "latitude": 33.911153, "longitude": -5.566662}
+{"restaurant_id": "R-109", "name": "Chez Ali Nour 109", "city": "Casablanca", "category": "libanais", "latitude": 33.527039, "longitude": -7.542147}
+{"restaurant_id": "R-110", "name": "Grill Al Firdaous 110", "city": "Rabat", "category": "burger", "latitude": 34.02356, "longitude": -6.891031}
+{"restaurant_id": "R-111", "name": "Dragon Salam 111", "city": "Casablanca", "category": "chinois", "latitude": 33.614406, "longitude": -7.559303}
+{"restaurant_id": "R-112", "name": "Douceurs Al Firdaous 112", "city": "Tanger", "category": "patisserie", "latitude": 35.694389, "longitude": -5.878545}
+{"restaurant_id": "R-113", "name": "Grill Yasmine 113", "city": "Tanger", "category": "burger", "latitude": 35.738543, "longitude": -5.825444}
+{"restaurant_id": "R-114", "name": "Beyrouth Nour 114", "city": "Rabat", "category": "libanais", "latitude": 33.984247, "longitude": -6.881375}
+{"restaurant_id": "R-115", "name": "Riad Atlas 115", "city": "Casablanca", "category": "marocain", "latitude": 33.611961, "longitude": -7.51766}
+{"restaurant_id": "R-116", "name": "Dar Nour 116", "city": "Tanger", "category": "marocain", "latitude": 35.72374, "longitude": -5.819666}
+{"restaurant_id": "R-117", "name": "Burger Zitoun 117", "city": "Fes", "category": "burger", "latitude": 34.000499, "longitude": -5.022559}
+{"restaurant_id": "R-118", "name": "Sushi Bar Al Firdaous 118", "city": "Rabat", "category": "sushi", "latitude": 34.096787, "longitude": -6.833063}
+{"restaurant_id": "R-119", "name": "Sakura Nour 119", "city": "Tanger", "category": "sushi", "latitude": 35.695914, "longitude": -5.912038}
+{"restaurant_id": "R-120", "name": "Douceurs Corniche 120", "city": "Casablanca", "category": "patisserie", "latitude": 33.522598, "longitude": -7.66158}
+{"restaurant_id": "R-121", "name": "Patisserie Atlas 121", "city": "Oujda", "category": "patisserie", "latitude": 34.665513, "longitude": -1.976747}
+{"restaurant_id": "R-122", "name": "Pizzeria Anfa 122", "city": "Tanger", "category": "pizza", "latitude": 35.809283, "longitude": -5.76214}
+{"restaurant_id": "R-123", "name": "Dar Salam 123", "city": "Casablanca", "category": "marocain", "latitude": 33.615411, "longitude": -7.572789}
+{"restaurant_id": "R-124", "name": "Tajine Medina 124", "city": "Agadir", "category": "marocain", "latitude": 30.419882, "longitude": -9.607265}
+{"restaurant_id": "R-125", "name": "Dragon Yasmine 125", "city": "Meknes", "category": "chinois", "latitude": 33.912864, "longitude": -5.529759}
+{"restaurant_id": "R-126", "name": "Tajine Zitoun 126", "city": "Fes", "category": "marocain", "latitude": 33.995443, "longitude": -5.06731}
+{"restaurant_id": "R-127", "name": "Tacos Al Firdaous 127", "city": "Casablanca", "category": "tacos", "latitude": 33.558463, "longitude": -7.559501}
+{"restaurant_id": "R-128", "name": "Pizzeria Majorelle 128", "city": "Marrakech", "category": "pizza", "latitude": 31.662613, "longitude": -7.948622}
+{"restaurant_id": "R-129", "name": "Riad Yasmine 129", "city": "Marrakech", "category": "marocain", "latitude": 31.655289, "longitude": -7.911713}
+{"restaurant_id": "R-130", "name": "Tajine Anfa 130", "city": "Rabat", "category": "marocain", "latitude": 34.086246, "longitude": -6.789339}
+{"restaurant_id": "R-131", "name": "Sushi Bar Yasmine 131", "city": "Casablanca", "category": "sushi", "latitude": 33.612933, "longitude": -7.578727}
+{"restaurant_id": "R-132", "name": "Tacos & Grill Majorelle 132", "city": "Casablanca", "category": "tacos", "latitude": 33.605057, "longitude": -7.518972}
+{"restaurant_id": "R-133", "name": "Douceurs Atlas 133", "city": "Marrakech", "category": "patisserie", "latitude": 31.645186, "longitude": -7.918792}
+{"restaurant_id": "R-134", "name": "Burger Atlas 134", "city": "Fes", "category": "burger", "latitude": 33.989728, "longitude": -4.972412}
+{"restaurant_id": "R-135", "name": "Trattoria Majorelle 135", "city": "Meknes", "category": "pizza", "latitude": 33.9057, "longitude": -5.505203}
+{"restaurant_id": "R-136", "name": "Douceurs Anfa 136", "city": "Casablanca", "category": "patisserie", "latitude": 33.652611, "longitude": -7.600058}
+{"restaurant_id": "R-137", "name": "Tacos & Grill Corniche 137", "city": "Agadir", "category": "tacos", "latitude": 30.413136, "longitude": -9.626731}
+{"restaurant_id": "R-138", "name": "Sushi Bar Medina 138", "city": "Casablanca", "category": "sushi", "latitude": 33.604088, "longitude": -7.623685}
+{"restaurant_id": "R-139", "name": "Pizza Atlas 139", "city": "Oujda", "category": "pizza", "latitude": 34.651723, "longitude": -1.936876}
+{"restaurant_id": "R-140", "name": "Panda Al Firdaous 140", "city": "Oujda", "category": "chinois", "latitude": 34.706626, "longitude": -1.901785}
+{"restaurant_id": "R-141", "name": "Tajine Corniche 141", "city": "Rabat", "category": "marocain", "latitude": 34.040521, "longitude": -6.841841}
+{"restaurant_id": "R-142", "name": "Pizzeria Majorelle 142", "city": "Rabat", "category": "pizza", "latitude": 34.028775, "longitude": -6.773172}
+{"restaurant_id": "R-143", "name": "Patisserie Al Firdaous 143", "city": "Rabat", "category": "patisserie", "latitude": 34.096603, "longitude": -6.824181}
+{"restaurant_id": "R-144", "name": "Sushi Bar Salam 144", "city": "Casablanca", "category": "sushi", "latitude": 33.495288, "longitude": -7.604521}
+{"restaurant_id": "R-145", "name": "Tacos & Grill Atlas 145", "city": "Casablanca", "category": "tacos", "latitude": 33.596734, "longitude": -7.645165}
+{"restaurant_id": "R-146", "name": "Grill Majorelle 146", "city": "Oujda", "category": "burger", "latitude": 34.667878, "longitude": -1.9114}
+{"restaurant_id": "R-147", "name": "Cafe Anfa 147", "city": "Marrakech", "category": "patisserie", "latitude": 31.610874, "longitude": -7.913601}
+{"restaurant_id": "R-148", "name": "Sushi Majorelle 148", "city": "Marrakech", "category": "sushi", "latitude": 31.673128, "longitude": -7.924394}
+{"restaurant_id": "R-149", "name": "Burger Majorelle 149", "city": "Rabat", "category": "burger", "latitude": 34.057068, "longitude": -6.787604}
+{"restaurant_id": "R-150", "name": "Patisserie Nour 150", "city": "Marrakech", "category": "patisserie", "latitude": 31.635673, "longitude": -8.00588}
+{"restaurant_id": "R-151", "name": "Dragon Corniche 151", "city": "Marrakech", "category": "chinois", "latitude": 31.688636, "longitude": -7.904176}
+{"restaurant_id": "R-152", "name": "Wok Medina 152", "city": "Casablanca", "category": "chinois", "latitude": 33.500084, "longitude": -7.550647}
+{"restaurant_id": "R-153", "name": "Dragon Anfa 153", "city": "Fes", "category": "chinois", "latitude": 34.032353, "longitude": -5.074377}
+{"restaurant_id": "R-154", "name": "Chez Ali Nour 154", "city": "Marrakech", "category": "libanais", "latitude": 31.565454, "longitude": -7.915429}
+{"restaurant_id": "R-155", "name": "Sushi Bar Anfa 155", "city": "Casablanca", "category": "sushi", "latitude": 33.505073, "longitude": -7.544756}
+{"restaurant_id": "R-156", "name": "Panda Atlas 156", "city": "Casablanca", "category": "chinois", "latitude": 33.629382, "longitude": -7.533425}
+{"restaurant_id": "R-157", "name": "Dragon Nour 157", "city": "Agadir", "category": "chinois", "latitude": 30.487381, "longitude": -9.672356}
+{"restaurant_id": "R-158", "name": "Burger Atlas 158", "city": "Casablanca", "category": "burger", "latitude": 33.562535, "longitude": -7.654049}
+{"restaurant_id": "R-159", "name": "Tacos & Grill Anfa 159", "city": "Tanger", "category": "tacos", "latitude": 35.79054, "longitude": -5.769452}
+{"restaurant_id": "R-160", "name": "Pizza Corniche 160", "city": "Casablanca", "category": "pizza", "latitude": 33.553075, "longitude": -7.646509}
+{"restaurant_id": "R-161", "name": "Sushi Anfa 161", "city": "Marrakech", "category": "sushi", "latitude": 31.562135, "longitude": -7.921766}
+{"restaurant_id": "R-162", "name": "Riad Yasmine 162", "city": "Tanger", "category": "marocain", "latitude": 35.702399, "longitude": -5.840216}
+{"restaurant_id": "R-163", "name": "Grill Al Firdaous 163", "city": "Casablanca", "category": "burger", "latitude": 33.636925, "longitude": -7.595359}
+{"restaurant_id": "R-164", "name": "Sushi Nour 164", "city": "Casablanca", "category": "sushi", "latitude": 33.644338, "longitude": -7.511776}
+{"restaurant_id": "R-165", "name": "Panda Majorelle 165", "city": "Casablanca", "category": "chinois", "latitude": 33.566194, "longitude": -7.621461}
+{"restaurant_id": "R-166", "name": "Patisserie Zitoun 166", "city": "Oujda", "category": "patisserie", "latitude": 34.662418, "longitude": -1.931167}
+{"restaurant_id": "R-167", "name": "Burger Medina 167", "city": "Casablanca", "category": "burger", "latitude": 33.537017, "longitude": -7.579251}
+{"restaurant_id": "R-168", "name": "Trattoria Nour 168", "city": "Tanger", "category": "pizza", "latitude": 35.812754, "longitude": -5.76953}
+{"restaurant_id": "R-169", "name": "Tajine Corniche 169", "city": "Fes", "category": "marocain", "latitude": 33.988141, "longitude": -5.049879}
+{"restaurant_id": "R-170", "name": "Sakura Atlas 170", "city": "Casablanca", "category": "sushi", "latitude": 33.637645, "longitude": -7.566386}
+{"restaurant_id": "R-171", "name": "Patisserie Yasmine 171", "city": "Rabat", "category": "patisserie", "latitude": 33.999278, "longitude": -6.900574}
+{"restaurant_id": "R-172", "name": "Cedre Medina 172", "city": "Meknes", "category": "libanais", "latitude": 33.841602, "longitude": -5.606154}
+{"restaurant_id": "R-173", "name": "Cedre Salam 173", "city": "Marrakech", "category": "libanais", "latitude": 31.695658, "longitude": -7.928224}
+{"restaurant_id": "R-174", "name": "Douceurs Corniche 174", "city": "Casablanca", "category": "patisserie", "latitude": 33.621777, "longitude": -7.594867}
+{"restaurant_id": "R-175", "name": "Tajine Medina 175", "city": "Casablanca", "category": "marocain", "latitude": 33.647863, "longitude": -7.541066}
+{"restaurant_id": "R-176", "name": "Wok Majorelle 176", "city": "Rabat", "category": "chinois", "latitude": 34.026752, "longitude": -6.848834}
+{"restaurant_id": "R-177", "name": "Grill Medina 177", "city": "Tanger", "category": "burger", "latitude": 35.811087, "longitude": -5.763553}
+{"restaurant_id": "R-178", "name": "Riad Al Firdaous 178", "city": "Casablanca", "category": "marocain", "latitude": 33.592227, "longitude": -7.518893}
+{"restaurant_id": "R-179", "name": "Tajine Atlas 179", "city": "Rabat", "category": "marocain", "latitude": 34.042565, "longitude": -6.847317}
+{"restaurant_id": "R-180", "name": "Wok Anfa 180", "city": "Fes", "category": "chinois", "latitude": 33.960355, "longitude": -5.074346}
+{"restaurant_id": "R-181", "name": "Tacos Zitoun 181", "city": "Oujda", "category": "tacos", "latitude": 34.743361, "longitude": -1.966894}
+{"restaurant_id": "R-182", "name": "Panda Anfa 182", "city": "Marrakech", "category": "chinois", "latitude": 31.691166, "longitude": -7.956312}
+{"restaurant_id": "R-183", "name": "Dragon Al Firdaous 183", "city": "Agadir", "category": "chinois", "latitude": 30.458245, "longitude": -9.643337}
+{"restaurant_id": "R-184", "name": "Riad Atlas 184", "city": "Rabat", "category": "marocain", "latitude": 34.097848, "longitude": -6.862826}
+{"restaurant_id": "R-185", "name": "Chez Ali Medina 185", "city": "Meknes", "category": "libanais", "latitude": 33.857641, "longitude": -5.472387}
+{"restaurant_id": "R-186", "name": "Patisserie Zitoun 186", "city": "Oujda", "category": "patisserie", "latitude": 34.704073, "longitude": -1.893057}
+{"restaurant_id": "R-187", "name": "Chez Ali Anfa 187", "city": "Casablanca", "category": "libanais", "latitude": 33.619016, "longitude": -7.636967}
+{"restaurant_id": "R-188", "name": "Tajine Zitoun 188", "city": "Agadir", "category": "marocain", "latitude": 30.477888, "longitude": -9.64082}
+{"restaurant_id": "R-189", "name": "Pizza Anfa 189", "city": "Fes", "category": "pizza", "latitude": 34.111104, "longitude": -4.993866}
+{"restaurant_id": "R-190", "name": "Snack Al Firdaous 190", "city": "Agadir", "category": "tacos", "latitude": 30.368889, "longitude": -9.620781}
+{"restaurant_id": "R-191", "name": "Chez Ali Anfa 191", "city": "Agadir", "category": "libanais", "latitude": 30.390259, "longitude": -9.657819}
+{"restaurant_id": "R-192", "name": "Snack Atlas 192", "city": "Rabat", "category": "tacos", "latitude": 34.017099, "longitude": -6.797117}
+{"restaurant_id": "R-193", "name": "Tacos & Grill Salam 193", "city": "Marrakech", "category": "tacos", "latitude": 31.584948, "longitude": -7.962683}
+{"restaurant_id": "R-194", "name": "Burger House Al Firdaous 194", "city": "Fes", "category": "burger", "latitude": 33.962832, "longitude": -5.003663}
+{"restaurant_id": "R-195", "name": "Tacos & Grill Nour 195", "city": "Rabat", "category": "tacos", "latitude": 33.952659, "longitude": -6.908674}
+{"restaurant_id": "R-196", "name": "Tacos Majorelle 196", "city": "Tanger", "category": "tacos", "latitude": 35.779391, "longitude": -5.820342}
+{"restaurant_id": "R-197", "name": "Panda Salam 197", "city": "Fes", "category": "chinois", "latitude": 34.000284, "longitude": -4.999412}
+{"restaurant_id": "R-198", "name": "Snack Salam 198", "city": "Rabat", "category": "tacos", "latitude": 34.056234, "longitude": -6.887196}
+{"restaurant_id": "R-199", "name": "Riad Corniche 199", "city": "Marrakech", "category": "marocain", "latitude": 31.681887, "longitude": -7.997303}
+{"restaurant_id": "R-200", "name": "Beyrouth Corniche 200", "city": "Fes", "category": "libanais", "latitude": 34.059517, "longitude": -5.020412}

@@ -1,0 +1,8 @@
+# Dépendances Python embarquées dans l'image Docker (docker/spark/Dockerfile)
+# Spark 3.5.3 (pyspark) est fourni par l'image de base quay.io/jupyter/pyspark-notebook:spark-3.5.3
+graphframes-py==0.12.3
+delta-spark==3.2.0
+kafka-python==2.0.2
+boto3==1.35.99
+networkx==3.3
+matplotlib==3.9.2
